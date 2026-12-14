@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@source "../components";
+
+@theme {
+  --color-ink: #06070a;
+  --color-mint: #4dffb4;
+  --color-violet: #8b7bff;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+body {
+  @apply bg-ink text-zinc-100 antialiased;
+  background-image:
+    radial-gradient(60rem 40rem at 80% -10%, #8b7bff1f, transparent 60%),
+    radial-gradient(50rem 35rem at -10% 110%, #4dffb414, transparent 60%),
+    linear-gradient(#ffffff06 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff06 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+  background-attachment: fixed;
+}
+@utility glass { @apply rounded-2xl border border-white/10 bg-white/[0.035] backdrop-blur-xl shadow-[inset_0_1px_0_#ffffff0f]; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mint disabled:cursor-not-allowed disabled:opacity-40; }
+@utility btn-primary { @apply bg-mint text-ink enabled:hover:brightness-110 [a&]:hover:brightness-110; }
+@utility btn-ghost { @apply border border-white/12 text-zinc-200 hover:bg-white/8; }
+@utility field { @apply w-full rounded-lg border border-white/10 bg-black/40 p-3 text-sm outline-none placeholder:text-zinc-600 focus:border-mint/60; }
+@utility label { @apply font-mono text-[11px] uppercase tracking-[0.18em] text-zinc-500; }
+@media print { body { background: #06070a; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .no-print { display: none !important; } }

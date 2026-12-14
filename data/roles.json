@@ -1,0 +1,669 @@
+{
+ "frontend": {
+  "label": "Frontend",
+  "skills": [
+   {
+    "skill": "JavaScript",
+    "aliases": [
+     "javascript",
+     "typescript",
+     "es6",
+     "node.js",
+     "nodejs"
+    ],
+    "requirement": "Writing JavaScript or TypeScript applications",
+    "resource": {
+     "title": "MDN JavaScript Guide",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+    },
+    "goals": [
+     "Master closures, promises and the event loop",
+     "Solve 10 array and object problems"
+    ],
+    "project": "Build a debounced live search with request cancellation"
+   },
+   {
+    "skill": "React",
+    "aliases": [
+     "react",
+     "next.js",
+     "nextjs",
+     "redux"
+    ],
+    "requirement": "Building user interfaces with React",
+    "resource": {
+     "title": "React: Learn",
+     "url": "https://react.dev/learn"
+    },
+    "goals": [
+     "Understand rendering, state and effects",
+     "Profile and fix a slow component"
+    ],
+    "project": "Build a virtualised, filterable data table"
+   },
+   {
+    "skill": "CSS",
+    "aliases": [
+     "css",
+     "tailwind",
+     "sass",
+     "flexbox",
+     "bootstrap"
+    ],
+    "requirement": "Responsive styling with CSS",
+    "resource": {
+     "title": "MDN CSS layout",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout"
+    },
+    "goals": [
+     "Practise Flexbox and Grid layouts",
+     "Make one page responsive from 360px up"
+    ],
+    "project": "Clone a pricing page responsively"
+   },
+   {
+    "skill": "Performance",
+    "aliases": [
+     "performance",
+     "lighthouse",
+     "web vitals",
+     "optimization",
+     "optimisation"
+    ],
+    "requirement": "Optimising web performance",
+    "resource": {
+     "title": "web.dev Core Web Vitals",
+     "url": "https://web.dev/articles/vitals"
+    },
+    "goals": [
+     "Learn LCP, INP and CLS",
+     "Audit a project and fix the top two issues"
+    ],
+    "project": "Before/after performance report for your portfolio"
+   },
+   {
+    "skill": "Testing",
+    "aliases": [
+     "testing",
+     "jest",
+     "vitest",
+     "pytest",
+     "cypress",
+     "playwright",
+     "unit test"
+    ],
+    "requirement": "Writing automated tests",
+    "resource": {
+     "title": "Playwright docs",
+     "url": "https://playwright.dev/docs/intro"
+    },
+    "goals": [
+     "Write unit tests for core logic",
+     "Add one end-to-end test"
+    ],
+    "project": "Add CI that runs tests on every push"
+   },
+   {
+    "skill": "System Design",
+    "aliases": [
+     "system design",
+     "architecture",
+     "scalability",
+     "microservices",
+     "distributed"
+    ],
+    "requirement": "Designing scalable systems",
+    "resource": {
+     "title": "System Design Primer",
+     "url": "https://github.com/donnemartin/system-design-primer"
+    },
+    "goals": [
+     "Practise requirements, estimates, API and data model",
+     "Explain caching, queues and sharding trade-offs"
+    ],
+    "project": "Write a one-page design doc for a URL shortener"
+   },
+   {
+    "skill": "HTTP & REST",
+    "aliases": [
+     "rest",
+     "restful",
+     "http",
+     "express",
+     "fastapi",
+     "api",
+     "graphql",
+     "flask",
+     "django",
+     "spring"
+    ],
+    "requirement": "Designing REST APIs over HTTP",
+    "resource": {
+     "title": "MDN HTTP",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+    },
+    "goals": [
+     "Learn methods, status codes and idempotency",
+     "Add validation and consistent errors to an API"
+    ],
+    "project": "Ship a documented REST API with pagination"
+   }
+  ]
+ },
+ "backend": {
+  "label": "Backend",
+  "skills": [
+   {
+    "skill": "HTTP & REST",
+    "aliases": [
+     "rest",
+     "restful",
+     "http",
+     "express",
+     "fastapi",
+     "api",
+     "graphql",
+     "flask",
+     "django",
+     "spring"
+    ],
+    "requirement": "Designing REST APIs over HTTP",
+    "resource": {
+     "title": "MDN HTTP",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+    },
+    "goals": [
+     "Learn methods, status codes and idempotency",
+     "Add validation and consistent errors to an API"
+    ],
+    "project": "Ship a documented REST API with pagination"
+   },
+   {
+    "skill": "SQL",
+    "aliases": [
+     "sql",
+     "postgres",
+     "postgresql",
+     "mysql",
+     "sqlite",
+     "mongodb",
+     "database",
+     "supabase"
+    ],
+    "requirement": "Modelling and querying relational databases",
+    "resource": {
+     "title": "PostgreSQL tutorial",
+     "url": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    "goals": [
+     "Practise joins, grouping and indexes",
+     "Read EXPLAIN ANALYZE output"
+    ],
+    "project": "Optimise a query on 1M seeded rows"
+   },
+   {
+    "skill": "Data Structures",
+    "aliases": [
+     "data structures",
+     "algorithms",
+     "dsa",
+     "leetcode",
+     "competitive programming"
+    ],
+    "requirement": "Data structures and algorithms",
+    "resource": {
+     "title": "NeetCode roadmap",
+     "url": "https://neetcode.io/roadmap"
+    },
+    "goals": [
+     "Cover hashing, two pointers, trees and graphs",
+     "Explain time and space complexity aloud"
+    ],
+    "project": "Implement an LRU cache with tests"
+   },
+   {
+    "skill": "Concurrency",
+    "aliases": [
+     "concurrency",
+     "multithreading",
+     "async",
+     "transactions",
+     "locking",
+     "queue",
+     "kafka"
+    ],
+    "requirement": "Handling concurrency and transactions",
+    "resource": {
+     "title": "PostgreSQL concurrency control",
+     "url": "https://www.postgresql.org/docs/current/mvcc.html"
+    },
+    "goals": [
+     "Understand isolation levels and locks",
+     "Reproduce and fix a race condition"
+    ],
+    "project": "Inventory service that never oversells"
+   },
+   {
+    "skill": "Authentication",
+    "aliases": [
+     "authentication",
+     "authorization",
+     "jwt",
+     "oauth",
+     "auth"
+    ],
+    "requirement": "Implementing authentication and authorisation",
+    "resource": {
+     "title": "OWASP Authentication Cheat Sheet",
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+    },
+    "goals": [
+     "Compare sessions and tokens",
+     "Add password reset and role checks"
+    ],
+    "project": "Add secure login to an existing app"
+   },
+   {
+    "skill": "System Design",
+    "aliases": [
+     "system design",
+     "architecture",
+     "scalability",
+     "microservices",
+     "distributed"
+    ],
+    "requirement": "Designing scalable systems",
+    "resource": {
+     "title": "System Design Primer",
+     "url": "https://github.com/donnemartin/system-design-primer"
+    },
+    "goals": [
+     "Practise requirements, estimates, API and data model",
+     "Explain caching, queues and sharding trade-offs"
+    ],
+    "project": "Write a one-page design doc for a URL shortener"
+   },
+   {
+    "skill": "DevOps",
+    "aliases": [
+     "docker",
+     "kubernetes",
+     "ci/cd",
+     "github actions",
+     "aws",
+     "gcp",
+     "azure",
+     "deployment",
+     "linux"
+    ],
+    "requirement": "Deploying services with containers and CI/CD",
+    "resource": {
+     "title": "Docker: Get started",
+     "url": "https://docs.docker.com/get-started/"
+    },
+    "goals": [
+     "Containerise a service",
+     "Set up a CI/CD pipeline"
+    ],
+    "project": "Deploy your API with Docker and CI"
+   },
+   {
+    "skill": "Testing",
+    "aliases": [
+     "testing",
+     "jest",
+     "vitest",
+     "pytest",
+     "cypress",
+     "playwright",
+     "unit test"
+    ],
+    "requirement": "Writing automated tests",
+    "resource": {
+     "title": "Playwright docs",
+     "url": "https://playwright.dev/docs/intro"
+    },
+    "goals": [
+     "Write unit tests for core logic",
+     "Add one end-to-end test"
+    ],
+    "project": "Add CI that runs tests on every push"
+   }
+  ]
+ },
+ "aiml": {
+  "label": "AI/ML",
+  "skills": [
+   {
+    "skill": "Python",
+    "aliases": [
+     "python",
+     "numpy",
+     "pandas"
+    ],
+    "requirement": "Programming in Python",
+    "resource": {
+     "title": "Python tutorial",
+     "url": "https://docs.python.org/3/tutorial/"
+    },
+    "goals": [
+     "Practise generators, typing and data structures",
+     "Vectorise a slow loop with NumPy"
+    ],
+    "project": "Data cleaning script with tests"
+   },
+   {
+    "skill": "ML Fundamentals",
+    "aliases": [
+     "machine learning",
+     "scikit",
+     "sklearn",
+     "regression",
+     "classification",
+     "deep learning",
+     "pytorch",
+     "tensorflow"
+    ],
+    "requirement": "Training machine learning models",
+    "resource": {
+     "title": "Google ML Crash Course",
+     "url": "https://developers.google.com/machine-learning/crash-course"
+    },
+    "goals": [
+     "Understand bias, variance and regularisation",
+     "Train and compare two baselines"
+    ],
+    "project": "End-to-end tabular classifier with a written error analysis"
+   },
+   {
+    "skill": "Model Evaluation",
+    "aliases": [
+     "precision",
+     "recall",
+     "f1",
+     "roc",
+     "cross-validation",
+     "model evaluation"
+    ],
+    "requirement": "Evaluating model quality with metrics",
+    "resource": {
+     "title": "scikit-learn model evaluation",
+     "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    },
+    "goals": [
+     "Choose metrics for imbalanced data",
+     "Tune a decision threshold from costs"
+    ],
+    "project": "Evaluation report with confusion matrix and PR curve"
+   },
+   {
+    "skill": "LLMs & Embeddings",
+    "aliases": [
+     "llm",
+     "gemini",
+     "openai",
+     "rag",
+     "embedding",
+     "langchain",
+     "transformer",
+     "nlp",
+     "prompt engineering",
+     "vector database"
+    ],
+    "requirement": "Building LLM applications with embeddings and retrieval",
+    "resource": {
+     "title": "Gemini API embeddings",
+     "url": "https://ai.google.dev/gemini-api/docs/embeddings"
+    },
+    "goals": [
+     "Build retrieval with embeddings",
+     "Measure retrieval recall on a small labelled set"
+    ],
+    "project": "RAG app that cites sources and can refuse"
+   },
+   {
+    "skill": "SQL",
+    "aliases": [
+     "sql",
+     "postgres",
+     "postgresql",
+     "mysql",
+     "sqlite",
+     "mongodb",
+     "database",
+     "supabase"
+    ],
+    "requirement": "Modelling and querying relational databases",
+    "resource": {
+     "title": "PostgreSQL tutorial",
+     "url": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    "goals": [
+     "Practise joins, grouping and indexes",
+     "Read EXPLAIN ANALYZE output"
+    ],
+    "project": "Optimise a query on 1M seeded rows"
+   },
+   {
+    "skill": "Data Structures",
+    "aliases": [
+     "data structures",
+     "algorithms",
+     "dsa",
+     "leetcode",
+     "competitive programming"
+    ],
+    "requirement": "Data structures and algorithms",
+    "resource": {
+     "title": "NeetCode roadmap",
+     "url": "https://neetcode.io/roadmap"
+    },
+    "goals": [
+     "Cover hashing, two pointers, trees and graphs",
+     "Explain time and space complexity aloud"
+    ],
+    "project": "Implement an LRU cache with tests"
+   },
+   {
+    "skill": "DevOps",
+    "aliases": [
+     "docker",
+     "kubernetes",
+     "ci/cd",
+     "github actions",
+     "aws",
+     "gcp",
+     "azure",
+     "deployment",
+     "linux"
+    ],
+    "requirement": "Deploying services with containers and CI/CD",
+    "resource": {
+     "title": "Docker: Get started",
+     "url": "https://docs.docker.com/get-started/"
+    },
+    "goals": [
+     "Containerise a service",
+     "Set up a CI/CD pipeline"
+    ],
+    "project": "Deploy your API with Docker and CI"
+   }
+  ]
+ },
+ "fullstack": {
+  "label": "Full-Stack",
+  "skills": [
+   {
+    "skill": "JavaScript",
+    "aliases": [
+     "javascript",
+     "typescript",
+     "es6",
+     "node.js",
+     "nodejs"
+    ],
+    "requirement": "Writing JavaScript or TypeScript applications",
+    "resource": {
+     "title": "MDN JavaScript Guide",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+    },
+    "goals": [
+     "Master closures, promises and the event loop",
+     "Solve 10 array and object problems"
+    ],
+    "project": "Build a debounced live search with request cancellation"
+   },
+   {
+    "skill": "React",
+    "aliases": [
+     "react",
+     "next.js",
+     "nextjs",
+     "redux"
+    ],
+    "requirement": "Building user interfaces with React",
+    "resource": {
+     "title": "React: Learn",
+     "url": "https://react.dev/learn"
+    },
+    "goals": [
+     "Understand rendering, state and effects",
+     "Profile and fix a slow component"
+    ],
+    "project": "Build a virtualised, filterable data table"
+   },
+   {
+    "skill": "HTTP & REST",
+    "aliases": [
+     "rest",
+     "restful",
+     "http",
+     "express",
+     "fastapi",
+     "api",
+     "graphql",
+     "flask",
+     "django",
+     "spring"
+    ],
+    "requirement": "Designing REST APIs over HTTP",
+    "resource": {
+     "title": "MDN HTTP",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+    },
+    "goals": [
+     "Learn methods, status codes and idempotency",
+     "Add validation and consistent errors to an API"
+    ],
+    "project": "Ship a documented REST API with pagination"
+   },
+   {
+    "skill": "SQL",
+    "aliases": [
+     "sql",
+     "postgres",
+     "postgresql",
+     "mysql",
+     "sqlite",
+     "mongodb",
+     "database",
+     "supabase"
+    ],
+    "requirement": "Modelling and querying relational databases",
+    "resource": {
+     "title": "PostgreSQL tutorial",
+     "url": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    "goals": [
+     "Practise joins, grouping and indexes",
+     "Read EXPLAIN ANALYZE output"
+    ],
+    "project": "Optimise a query on 1M seeded rows"
+   },
+   {
+    "skill": "Authentication",
+    "aliases": [
+     "authentication",
+     "authorization",
+     "jwt",
+     "oauth",
+     "auth"
+    ],
+    "requirement": "Implementing authentication and authorisation",
+    "resource": {
+     "title": "OWASP Authentication Cheat Sheet",
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+    },
+    "goals": [
+     "Compare sessions and tokens",
+     "Add password reset and role checks"
+    ],
+    "project": "Add secure login to an existing app"
+   },
+   {
+    "skill": "System Design",
+    "aliases": [
+     "system design",
+     "architecture",
+     "scalability",
+     "microservices",
+     "distributed"
+    ],
+    "requirement": "Designing scalable systems",
+    "resource": {
+     "title": "System Design Primer",
+     "url": "https://github.com/donnemartin/system-design-primer"
+    },
+    "goals": [
+     "Practise requirements, estimates, API and data model",
+     "Explain caching, queues and sharding trade-offs"
+    ],
+    "project": "Write a one-page design doc for a URL shortener"
+   },
+   {
+    "skill": "Security",
+    "aliases": [
+     "security",
+     "owasp",
+     "xss",
+     "csrf",
+     "encryption"
+    ],
+    "requirement": "Securing web applications",
+    "resource": {
+     "title": "OWASP Top Ten",
+     "url": "https://owasp.org/www-project-top-ten/"
+    },
+    "goals": [
+     "Study injection, XSS and access control",
+     "Threat-model your own app"
+    ],
+    "project": "Fix findings from a self security review"
+   },
+   {
+    "skill": "DevOps",
+    "aliases": [
+     "docker",
+     "kubernetes",
+     "ci/cd",
+     "github actions",
+     "aws",
+     "gcp",
+     "azure",
+     "deployment",
+     "linux"
+    ],
+    "requirement": "Deploying services with containers and CI/CD",
+    "resource": {
+     "title": "Docker: Get started",
+     "url": "https://docs.docker.com/get-started/"
+    },
+    "goals": [
+     "Containerise a service",
+     "Set up a CI/CD pipeline"
+    ],
+    "project": "Deploy your API with Docker and CI"
+   }
+  ]
+ }
+}

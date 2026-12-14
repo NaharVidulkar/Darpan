@@ -1,0 +1,230 @@
+[
+  {
+    "role": "frontend",
+    "resumeText": "Software & AI Engineer targeting Frontend roles.\nBuilt production systems using optimisation for optimising web performance.\nBuilt production systems using microservices for designing scalable systems.\nBuilt production systems using next.js for building user interfaces with react.",
+    "expectedSkills": [
+      "Performance",
+      "System Design",
+      "React"
+    ]
+  },
+  {
+    "role": "frontend",
+    "resumeText": "Software & AI Engineer targeting Frontend roles.\nBuilt production systems using distributed for designing scalable systems.\nBuilt production systems using nodejs for writing javascript or typescript applications.\nBuilt production systems using sass for responsive styling with css.",
+    "expectedSkills": [
+      "System Design",
+      "JavaScript",
+      "CSS"
+    ]
+  },
+  {
+    "role": "frontend",
+    "resumeText": "Software & AI Engineer targeting Frontend roles.\nBuilt production systems using typescript for writing javascript or typescript applications.\nBuilt production systems using next.js for building user interfaces with react.\nBuilt production systems using tailwind for responsive styling with css.",
+    "expectedSkills": [
+      "JavaScript",
+      "React",
+      "CSS"
+    ]
+  },
+  {
+    "role": "frontend",
+    "resumeText": "Software & AI Engineer targeting Frontend roles.\nBuilt production systems using node.js for writing javascript or typescript applications.\nBuilt production systems using spring for designing rest apis over http.\nBuilt production systems using react for building user interfaces with react.",
+    "expectedSkills": [
+      "JavaScript",
+      "HTTP & REST",
+      "React"
+    ]
+  },
+  {
+    "role": "frontend",
+    "resumeText": "Software & AI Engineer targeting Frontend roles.\nBuilt production systems using lighthouse for optimising web performance.\nBuilt production systems using graphql for designing rest apis over http.\nBuilt production systems using pytest for writing automated tests.",
+    "expectedSkills": [
+      "Performance",
+      "HTTP & REST",
+      "Testing"
+    ]
+  },
+  {
+    "role": "frontend",
+    "resumeText": "Software & AI Engineer targeting Frontend roles.\nBuilt production systems using performance for optimising web performance.\nBuilt production systems using react for building user interfaces with react.\nBuilt production systems using microservices for designing scalable systems.",
+    "expectedSkills": [
+      "Performance",
+      "React",
+      "System Design"
+    ]
+  },
+  {
+    "role": "backend",
+    "resumeText": "Software & AI Engineer targeting Backend roles.\nBuilt production systems using transactions for handling concurrency and transactions.\nBuilt production systems using sql for modelling and querying relational databases.\nBuilt production systems using distributed for designing scalable systems.\nBuilt production systems using authorization for implementing authentication and authorisation.",
+    "expectedSkills": [
+      "Concurrency",
+      "SQL",
+      "System Design",
+      "Authentication"
+    ]
+  },
+  {
+    "role": "backend",
+    "resumeText": "Software & AI Engineer targeting Backend roles.\nBuilt production systems using mongodb for modelling and querying relational databases.\nBuilt production systems using kafka for handling concurrency and transactions.\nBuilt production systems using pytest for writing automated tests.\nBuilt production systems using linux for deploying services with containers and ci/cd.",
+    "expectedSkills": [
+      "SQL",
+      "Concurrency",
+      "Testing",
+      "DevOps"
+    ]
+  },
+  {
+    "role": "backend",
+    "resumeText": "Software & AI Engineer targeting Backend roles.\nBuilt production systems using ci/cd for deploying services with containers and ci/cd.\nBuilt production systems using playwright for writing automated tests.\nBuilt production systems using oauth for implementing authentication and authorisation.\nBuilt production systems using transactions for handling concurrency and transactions.",
+    "expectedSkills": [
+      "DevOps",
+      "Testing",
+      "Authentication",
+      "Concurrency"
+    ]
+  },
+  {
+    "role": "backend",
+    "resumeText": "Software & AI Engineer targeting Backend roles.\nBuilt production systems using auth for implementing authentication and authorisation.\nBuilt production systems using deployment for deploying services with containers and ci/cd.\nBuilt production systems using mysql for modelling and querying relational databases.\nBuilt production systems using dsa for data structures and algorithms.",
+    "expectedSkills": [
+      "Authentication",
+      "DevOps",
+      "SQL",
+      "Data Structures"
+    ]
+  },
+  {
+    "role": "backend",
+    "resumeText": "Software & AI Engineer targeting Backend roles.\nBuilt production systems using jest for writing automated tests.\nBuilt production systems using fastapi for designing rest apis over http.\nBuilt production systems using scalability for designing scalable systems.\nBuilt production systems using dsa for data structures and algorithms.",
+    "expectedSkills": [
+      "Testing",
+      "HTTP & REST",
+      "System Design",
+      "Data Structures"
+    ]
+  },
+  {
+    "role": "backend",
+    "resumeText": "Software & AI Engineer targeting Backend roles.\nBuilt production systems using database for modelling and querying relational databases.\nBuilt production systems using playwright for writing automated tests.\nBuilt production systems using ci/cd for deploying services with containers and ci/cd.\nBuilt production systems using architecture for designing scalable systems.",
+    "expectedSkills": [
+      "SQL",
+      "Testing",
+      "DevOps",
+      "System Design"
+    ]
+  },
+  {
+    "role": "aiml",
+    "resumeText": "Software & AI Engineer targeting AI/ML roles.\nBuilt production systems using numpy for programming in python.\nBuilt production systems using prompt engineering for building llm applications with embeddings and retrieval.\nBuilt production systems using leetcode for data structures and algorithms.",
+    "expectedSkills": [
+      "Python",
+      "LLMs & Embeddings",
+      "Data Structures"
+    ]
+  },
+  {
+    "role": "aiml",
+    "resumeText": "Software & AI Engineer targeting AI/ML roles.\nBuilt production systems using transformer for building llm applications with embeddings and retrieval.\nBuilt production systems using numpy for programming in python.\nBuilt production systems using machine learning for training machine learning models.",
+    "expectedSkills": [
+      "LLMs & Embeddings",
+      "Python",
+      "ML Fundamentals"
+    ]
+  },
+  {
+    "role": "aiml",
+    "resumeText": "Software & AI Engineer targeting AI/ML roles.\nBuilt production systems using deployment for deploying services with containers and ci/cd.\nBuilt production systems using sql for modelling and querying relational databases.\nBuilt production systems using langchain for building llm applications with embeddings and retrieval.",
+    "expectedSkills": [
+      "DevOps",
+      "SQL",
+      "LLMs & Embeddings"
+    ]
+  },
+  {
+    "role": "aiml",
+    "resumeText": "Software & AI Engineer targeting AI/ML roles.\nBuilt production systems using cross-validation for evaluating model quality with metrics.\nBuilt production systems using prompt engineering for building llm applications with embeddings and retrieval.\nBuilt production systems using competitive programming for data structures and algorithms.",
+    "expectedSkills": [
+      "Model Evaluation",
+      "LLMs & Embeddings",
+      "Data Structures"
+    ]
+  },
+  {
+    "role": "aiml",
+    "resumeText": "Software & AI Engineer targeting AI/ML roles.\nBuilt production systems using classification for training machine learning models.\nBuilt production systems using transformer for building llm applications with embeddings and retrieval.\nBuilt production systems using deployment for deploying services with containers and ci/cd.",
+    "expectedSkills": [
+      "ML Fundamentals",
+      "LLMs & Embeddings",
+      "DevOps"
+    ]
+  },
+  {
+    "role": "aiml",
+    "resumeText": "Software & AI Engineer targeting AI/ML roles.\nBuilt production systems using pandas for programming in python.\nBuilt production systems using transformer for building llm applications with embeddings and retrieval.\nBuilt production systems using model evaluation for evaluating model quality with metrics.",
+    "expectedSkills": [
+      "Python",
+      "LLMs & Embeddings",
+      "Model Evaluation"
+    ]
+  },
+  {
+    "role": "fullstack",
+    "resumeText": "Software & AI Engineer targeting Full-Stack roles.\nBuilt production systems using spring for designing rest apis over http.\nBuilt production systems using encryption for securing web applications.\nBuilt production systems using sql for modelling and querying relational databases.\nBuilt production systems using redux for building user interfaces with react.",
+    "expectedSkills": [
+      "HTTP & REST",
+      "Security",
+      "SQL",
+      "React"
+    ]
+  },
+  {
+    "role": "fullstack",
+    "resumeText": "Software & AI Engineer targeting Full-Stack roles.\nBuilt production systems using typescript for writing javascript or typescript applications.\nBuilt production systems using deployment for deploying services with containers and ci/cd.\nBuilt production systems using architecture for designing scalable systems.\nBuilt production systems using sql for modelling and querying relational databases.",
+    "expectedSkills": [
+      "JavaScript",
+      "DevOps",
+      "System Design",
+      "SQL"
+    ]
+  },
+  {
+    "role": "fullstack",
+    "resumeText": "Software & AI Engineer targeting Full-Stack roles.\nBuilt production systems using oauth for implementing authentication and authorisation.\nBuilt production systems using mongodb for modelling and querying relational databases.\nBuilt production systems using api for designing rest apis over http.\nBuilt production systems using redux for building user interfaces with react.",
+    "expectedSkills": [
+      "Authentication",
+      "SQL",
+      "HTTP & REST",
+      "React"
+    ]
+  },
+  {
+    "role": "fullstack",
+    "resumeText": "Software & AI Engineer targeting Full-Stack roles.\nBuilt production systems using authentication for implementing authentication and authorisation.\nBuilt production systems using csrf for securing web applications.\nBuilt production systems using sql for modelling and querying relational databases.\nBuilt production systems using django for designing rest apis over http.",
+    "expectedSkills": [
+      "Authentication",
+      "Security",
+      "SQL",
+      "HTTP & REST"
+    ]
+  },
+  {
+    "role": "fullstack",
+    "resumeText": "Software & AI Engineer targeting Full-Stack roles.\nBuilt production systems using javascript for writing javascript or typescript applications.\nBuilt production systems using rest for designing rest apis over http.\nBuilt production systems using next.js for building user interfaces with react.\nBuilt production systems using github actions for deploying services with containers and ci/cd.",
+    "expectedSkills": [
+      "JavaScript",
+      "HTTP & REST",
+      "React",
+      "DevOps"
+    ]
+  },
+  {
+    "role": "fullstack",
+    "resumeText": "Software & AI Engineer targeting Full-Stack roles.\nBuilt production systems using typescript for writing javascript or typescript applications.\nBuilt production systems using oauth for implementing authentication and authorisation.\nBuilt production systems using react for building user interfaces with react.\nBuilt production systems using distributed for designing scalable systems.",
+    "expectedSkills": [
+      "JavaScript",
+      "Authentication",
+      "React",
+      "System Design"
+    ]
+  }
+]

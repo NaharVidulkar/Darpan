@@ -1,0 +1,32 @@
+{
+  "modelType": "RidgeRegression (TF-IDF + Rubric Features)",
+  "features": [
+    "bias",
+    "tfidf_cosine_similarity",
+    "keyword_hit_rate",
+    "length_ratio",
+    "reasoning_density",
+    "bigram_overlap"
+  ],
+  "weights": [
+    14.3958,
+    47.6312,
+    5.4996,
+    2.7925,
+    2.6915,
+    15.4471
+  ],
+  "metrics": {
+    "trainSamples": 320,
+    "testSamples": 80,
+    "mae": 10.24,
+    "rmse": 12.13,
+    "r2": 0.8518
+  },
+  "resumeCalibration": {
+    "optimalTfidfThreshold": 0.1,
+    "precision": 0.8485,
+    "recall": 0.6667,
+    "f1": 0.7467
+  }
+}
