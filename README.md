@@ -1,4 +1,3 @@
-&lt;div align=&quot;center&quot;&gt;
 
 # 🪞 Darpan — Your AI Interview Mirror
 
@@ -14,7 +13,6 @@ Built for **SVC Buildathon 2026** — *Problem Statement 01: AI-Powered Educatio
 
 [Repository](https://github.com/NaharVidulkar/Darpan) · [Quick Start](#-quick-start) · [Architecture](#%EF%B8%8F-system-architecture) · [ML Benchmarks](#-aiml-pipeline--benchmarks) · [API Reference](#-api-endpoints)
 
-&lt;/div&gt;
 
 ---
 
